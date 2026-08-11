@@ -12,7 +12,7 @@ import { CorkboardNow } from "@/components/sections/corkboard-now";
 import { StickerLaptop } from "@/components/sections/sticker-laptop";
 import { DailyDrivers } from "@/components/sections/daily-drivers";
 import { Talks } from "@/components/sections/talks";
-import { Passport } from "@/components/sections/passport";
+// import { Passport } from "@/components/sections/passport"; // passport section paused
 import { Proverb } from "@/components/sections/proverb";
 import { Faith } from "@/components/sections/faith";
 import { LatestWriting } from "@/components/sections/latest-writing";
@@ -45,7 +45,7 @@ export default function Home() {
       <StickerLaptop />
       <DailyDrivers />
       <Talks />
-      <Passport />
+      {/* <Passport /> passport section paused */}
       <Proverb />
       <Faith />
       <LatestWriting post={latestPost} />
