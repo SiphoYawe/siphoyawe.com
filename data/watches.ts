@@ -33,7 +33,7 @@ export const WATCHES: Watch[] = [
   {
     id: "cartier-tank",
     brand: "Cartier",
-    model: "Tank Must, Large",
+    model: "Tank Must",
     why: "Was on the wishlist for years. Now it's on the wrist.",
     tone: "steel",
     image: "/images/watches/cartier-tank.webp",
