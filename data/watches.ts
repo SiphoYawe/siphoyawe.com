@@ -12,7 +12,7 @@ export type Watch = {
   wishlist?: boolean;
 };
 
-/** The collection, per Sipho. The last one is a hint, not a possession. */
+/** The collection, per Sipho. */
 export const WATCHES: Watch[] = [
   {
     id: "seiko-5-snxs79",
@@ -33,10 +33,9 @@ export const WATCHES: Watch[] = [
   {
     id: "cartier-tank",
     brand: "Cartier",
-    model: "Tank",
-    why: "One day. Someone reading this can buy it for me.",
+    model: "Tank Must, Large",
+    why: "Was on the wishlist for years. Now it's on the wrist.",
     tone: "steel",
     image: "/images/watches/cartier-tank.webp",
-    wishlist: true,
   },
 ];

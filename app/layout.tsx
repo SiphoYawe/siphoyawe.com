@@ -30,7 +30,7 @@ const GA_ID = "G-0TT8KPC3R9";
 
 const TITLE = "Sipho Yawe | Builder in Web3, Writer, Speaker";
 const DESCRIPTION =
-  "The personal corner of Sipho Yawe: building in DeFi at LI.FI, writing, and speaking. Come in, look around, say hello.";
+  "The personal corner of Sipho Yawe: building in DeFi, writing, and speaking. Come in, look around, say hello.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://siphoyawe.com"),
@@ -74,7 +74,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: TITLE,
     description:
-      "The personal corner of Sipho Yawe: building in DeFi at LI.FI, writing, and speaking.",
+      "The personal corner of Sipho Yawe: building in DeFi, writing, and speaking.",
     url: "https://siphoyawe.com",
     siteName: "Sipho Yawe",
     type: "website",

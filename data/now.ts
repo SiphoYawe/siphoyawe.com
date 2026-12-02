@@ -3,12 +3,12 @@
  * updated periodically. TODO(Sipho): refresh whenever life moves.
  */
 export const NOW = {
-  updated: "July 2026",
+  updated: "December 2026",
   cards: [
     {
       id: "building",
       label: "building",
-      text: "Zion, and everything LI.FI is doing across crypto, blockchain, and DeFi.",
+      text: "Zion, and new products across crypto, blockchain, and DeFi.",
       rotate: -2,
     },
     {

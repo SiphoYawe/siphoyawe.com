@@ -16,7 +16,7 @@ import { Talks } from "@/components/sections/talks";
 import { Proverb } from "@/components/sections/proverb";
 import { Faith } from "@/components/sections/faith";
 import { LatestWriting } from "@/components/sections/latest-writing";
-import { Testimonials } from "@/components/sections/testimonials";
+// import { Testimonials } from "@/components/sections/testimonials"; // kind words section paused
 import { Guestbook } from "@/components/sections/guestbook";
 import { Connect } from "@/components/sections/connect";
 import { getAllPosts } from "@/lib/blog";
@@ -49,7 +49,7 @@ export default function Home() {
       <Proverb />
       <Faith />
       <LatestWriting post={latestPost} />
-      <Testimonials />
+      {/* <Testimonials /> kind words section paused */}
       <Guestbook />
       <Connect />
     </main>

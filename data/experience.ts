@@ -18,7 +18,7 @@ export type Experience = {
  * The enamel-pin timeline (brief section 6.4): three roles, Kampala (March
  * 2023) to now. Grounded in Sipho's CV (WORK-HISTORY-AUTHORITATIVE). Newest
  * last so the pins read left-to-right as a journey; the first pin sits in
- * Uganda. Kampala 2023 → Sheffield 2025 → LI.FI 2026.
+ * Uganda. Kampala 2023 → Sheffield 2025 → LI.FI 2026 (ended Sep 2026).
  */
 export const EXPERIENCE: Experience[] = [
   {
@@ -48,10 +48,10 @@ export const EXPERIENCE: Experience[] = [
     company: "LI.FI",
     role: "DevRel Engineer",
     start: "Jun 2026",
-    end: "now",
+    end: "Sep 2026",
     pinColor: "azure",
     monogram: "LI",
     pinSlug: "pins/pin-lifi",
-    note: "Docs, integration guides, and developer content for cross-chain bridging. The dream gig.",
+    note: "Docs, integration guides, and developer content for cross-chain bridging.",
   },
 ];

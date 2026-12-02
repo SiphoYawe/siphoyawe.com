@@ -26,7 +26,6 @@ const person = {
   url: SITE_URL,
   image: `${SITE_URL}/opengraph-image.png`,
   jobTitle: "Developer Relations Engineer",
-  worksFor: { "@type": "Organization", name: "LI.FI", url: "https://li.fi" },
   alumniOf: {
     "@type": "CollegeOrUniversity",
     name: "University of Sheffield",
